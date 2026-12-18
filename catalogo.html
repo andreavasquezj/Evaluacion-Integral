@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Hace que el sitio se adapte al ancho de celulares (responsive) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Dreamy Delights</title>
+
+   <!-- Favicon: Logo de cupcake -->
+  <link rel="icon" href="img/magdalena.png" type="image/png">
+
+  <!-- Google Fonts: Poiret One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== ESTILOS (el orden importa: primero librerías, al final los propios) ===== -->
+  <!-- Bootstrap 5.3: cuadrícula, componentes y utilities -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilos del plugin bxSlider -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css" rel="stylesheet">
+  <!-- Nuestros estilos (van al final para poder sobrescribir a los anteriores) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==================== SECCIÓN: NAVBAR (igual en las 4 páginas) ==================== -->
+  <!-- navbar-expand-lg: menú completo en pantallas grandes, hamburguesa en pequeñas -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <!-- Logo y nombre de la tienda -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="img/magdalena.png" alt="Logo Dulce Nube" width="36" height="36" class="me-2 rounded-circle">Dreamy Delights
+      </a>
+      <!-- Botón hamburguesa: abre/cierra el menú (#menu) en celulares -->
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Enlaces de las 4 páginas; ms-auto los alinea a la derecha -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== CONTENIDO PRINCIPAL (cambia en cada página) ==================== -->
+  <main class="container py-4">
+    <h1 class="mb-3">Catálogo</h1>
+
+    <!-- ===== SECCIÓN 1: PESTAÑAS (componente: tabs) ===== -->
+    <section>
+      <!-- Botones de las pestañas -->
+      <ul class="nav nav-tabs">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#t1">Tortas y pasteles</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t2">Para llevar</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t3">Lista de precios</button></li>
+      </ul>
+      <!-- Contenido de cada pestaña -->
+      <div class="tab-content pt-4">
+        <div class="tab-pane fade show active" id="t1"><div class="row g-4">
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/cheesecake.jpg" class="card-img-top" alt="Cheesecake de fresa">
+            <div class="card-body">
+              <h5 class="card-title">Cheesecake de fresa</h5>
+              <p class="card-text">Base crujiente y fresas frescas.</p>
+              <p class="fw-bold text-rosa">S/ 18</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Cheesecake de fresa">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/brownie.jpg" class="card-img-top" alt="Brownie de chocolate">
+            <div class="card-body">
+              <h5 class="card-title">Brownie de chocolate</h5>
+              <p class="card-text">Intenso y húmedo.</p>
+              <p class="fw-bold text-rosa">S/ 9</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Brownie de chocolate">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/torta.jpg" class="card-img-top" alt="Torta tres leches">
+            <div class="card-body">
+              <h5 class="card-title">Torta tres leches</h5>
+              <p class="card-text">Clásica y cremosa.</p>
+              <p class="fw-bold text-rosa">S/ 22</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Torta tres leches">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        </div></div>
+        <div class="tab-pane fade" id="t2"><div class="row g-4">
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/cupcake.jpg" class="card-img-top" alt="Cupcake de vainilla">
+            <div class="card-body">
+              <h5 class="card-title">Cupcake de vainilla</h5>
+              <p class="card-text">Con crema de mantequilla.</p>
+              <p class="fw-bold text-rosa">S/ 8</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Cupcake de vainilla">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/dona.jpg" class="card-img-top" alt="Dona glaseada">
+            <div class="card-body">
+              <h5 class="card-title">Dona glaseada</h5>
+              <p class="card-text">Glaseado rosa, esponjosa.</p>
+              <p class="fw-bold text-rosa">S/ 6</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Dona glaseada">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/galletas.jpg" class="card-img-top" alt="Galletas con chispas">
+            <div class="card-body">
+              <h5 class="card-title">Galletas con chispas</h5>
+              <p class="card-text">Horneadas cada mañana.</p>
+              <p class="fw-bold text-rosa">S/ 5</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Galletas con chispas">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        </div></div>
+        <!-- Pestaña 3: tabla responsive (se desliza de lado en pantallas pequeñas) -->
+        <div class="tab-pane fade" id="t3">
+          <div class="table-responsive">
+            <table class="table table-striped align-middle">
+              <thead class="table-rosa"><tr><th>Postre</th><th>Descripción</th><th>Precio</th></tr></thead>
+              <tbody>
+            <tr><td>Cheesecake de fresa</td><td>Base crujiente y fresas frescas.</td><td>S/ 18</td></tr>
+            <tr><td>Cupcake de vainilla</td><td>Con crema de mantequilla.</td><td>S/ 8</td></tr>
+            <tr><td>Dona glaseada</td><td>Glaseado rosa, esponjosa.</td><td>S/ 6</td></tr>
+            <tr><td>Brownie de chocolate</td><td>Intenso y húmedo.</td><td>S/ 9</td></tr>
+            <tr><td>Galletas con chispas</td><td>Horneadas cada mañana.</td><td>S/ 5</td></tr>
+            <tr><td>Torta tres leches</td><td>Clásica y cremosa.</td><td>S/ 22</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 2: ALÉRGENOS (componente: modal) ===== -->
+    <section class="text-center mt-4">
+      <!-- Este botón abre el modal #alergenos -->
+      <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#alergenos">Información de alérgenos</button>
+      <div class="modal fade" id="alergenos" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header"><h5 class="modal-title">Alérgenos</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">Nuestros postres pueden contener gluten, huevo, lácteos y frutos secos.</div>
+            <div class="modal-footer"><button class="btn btn-rosa" data-bs-dismiss="modal">Entendido</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== SECCIÓN: PIE DE PÁGINA (igual en las 4 páginas) ==================== -->
+  <footer class="text-center text-white py-4 mt-5">
+    <div class="container">
+      <p class="mb-1">Dreamy Delights · Av. Larco 123, Miraflores, Lima</p>
+      <p class="mb-0 small">© 2026 Dreamy Delights. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS (el orden es obligatorio) ==================== -->
+  <!-- 1. jQuery: SIEMPRE primero, los plugins dependen de él -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- 2. Bootstrap JS: hace funcionar menú, modal, tabs, acordeón y carousel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <!-- 3. Plugins de jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.5/sweetalert2.all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <!-- 4. Nuestros archivos JS: uno por plugin -->
+  <script src="js/slider.js"></script>
+  <script src="js/alertas.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>
