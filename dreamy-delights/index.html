@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- UTF-8 para tildes y ñ, y viewport para que el celular use el ancho real de la pantalla -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Título de la pestaña y descripción para buscadores, propios de esta página -->
+  <title>Inicio | Dreamy Delights</title>
+  <meta name="description" content="Dreamy Delights: pasteleria de miraflores.">
+
+  <!-- Favicon: Logo de cupcake -->
+  <link rel="icon" href="img/magdalena.png" type="image/png">
+
+  <!-- Google Fonts: Poiret One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== ESTILOS (el orden importa: primero librerías, al final los propios) ===== -->
+  <!-- Bootstrap 5.3: cuadrícula, componentes y utilities -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilos del plugin bxSlider -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css" rel="stylesheet">
+  <!-- Nuestros estilos (van al final para poder sobrescribir a los anteriores) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- ==================== SECCIÓN: NAVBAR (igual en las 4 páginas) ==================== -->
+  <!-- navbar-expand-lg: menú completo en pantallas grandes, hamburguesa en pequeñas -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <!-- Logo y nombre de la tienda -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="img/magdalena.png" alt="Logo Dulce Nube" width="36" height="36" class="me-2 rounded-circle">Dreamy Delights
+      </a>
+      <!-- Botón hamburguesa: abre/cierra el menú (#menu) en celulares -->
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Enlaces de las 4 páginas; ms-auto los alinea a la derecha -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== CONTENIDO PRINCIPAL (cambia en cada página) ==================== -->
+  <main class="container py-4">
+    <!-- ===== SECCIÓN 1: SLIDER DE PORTADA (plugin bxSlider, js/slider.js) ===== -->
+    <section class="mb-5">
+      <ul class="bxslider">
+        <li class="slide"><img src="img/slide1.jpg" alt="Postres hechos con amor"><h2>Postres hechos con amor</h2></li>
+        <li class="slide"><img src="img/slide2.jpg" alt="Pasteles para cada ocasión"><h2>Pasteles para cada ocasión</h2></li>
+        <li class="slide"><img src="img/slide3.jpg" alt="Donas frescas todos los días"><h2>Donas frescas todos los días</h2></li>
+      </ul>
+    </section>
+
+    <!-- ===== SECCIÓN 2: PRODUCTOS DESTACADOS (componente: cards) ===== -->
+    <section>
+      <h2 class="text-center mb-4">Nuestros favoritos</h2>
+      <div class="row g-4">  <!-- row + g-4: fila con espacio entre columnas -->
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/cheesecake.jpg" class="card-img-top" alt="Cheesecake de fresa">
+            <div class="card-body">
+              <h5 class="card-title">Cheesecake de fresa</h5>
+              <p class="card-text">Base crujiente y fresas frescas.</p>
+              <p class="fw-bold text-rosa">S/ 18</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Cheesecake de fresa">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/cupcake.jpg" class="card-img-top" alt="Cupcake de vainilla">
+            <div class="card-body">
+              <h5 class="card-title">Cupcake de vainilla</h5>
+              <p class="card-text">Con crema de mantequilla.</p>
+              <p class="fw-bold text-rosa">S/ 8</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Cupcake de vainilla">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+        <!-- Card de producto: col-* define cuántas caben por fila según el ancho de pantalla -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="img/dona.jpg" class="card-img-top" alt="Dona glaseada">
+            <div class="card-body">
+              <h5 class="card-title">Dona glaseada</h5>
+              <p class="card-text">Glaseado rosa, esponjosa.</p>
+              <p class="fw-bold text-rosa">S/ 6</p>
+              <!-- data-producto lo lee alertas.js para mostrar el aviso -->
+              <button class="btn btn-rosa btn-comprar" data-producto="Dona glaseada">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 3: RESEÑAS (componente: carousel de Bootstrap) ===== -->
+    <section class="my-5">
+      <h2 class="text-center mb-4">Lo que dicen nuestros clientes</h2>
+      <div id="resenas" class="carousel slide text-center" data-bs-ride="carousel">
+        <div class="carousel-inner p-4 rounded resena">
+          <div class="carousel-item active"><p class="fs-5">“El mejor cheesecake de Lima.”</p><small>— Ana P.</small></div>
+          <div class="carousel-item"><p class="fs-5">“Los pasteles llegaron perfectos a mi fiesta.”</p><small>— Luis M.</small></div>
+          <div class="carousel-item"><p class="fs-5">“Las donas siempre están frescas.”</p><small>— Sofía R.</small></div>
+        </div>
+        <!-- Flechas anterior / siguiente -->
+        <button class="carousel-control-prev" data-bs-target="#resenas" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" data-bs-target="#resenas" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== SECCIÓN: PIE DE PÁGINA (igual en las 4 páginas) ==================== -->
+  <footer class="text-center text-white py-4 mt-5">
+    <div class="container">
+      <p class="mb-1">Dreamy Delights · Av. Larco 123, Miraflores, Lima</p>
+      <p class="mb-0 small">© 2026 Dreamy Delights. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS (el orden es obligatorio) ==================== -->
+  <!-- 1. jQuery: SIEMPRE primero, los plugins dependen de él -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- 2. Bootstrap JS: hace funcionar menú, modal, tabs, acordeón y carousel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <!-- 3. Plugins de jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.5/sweetalert2.all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <!-- 4. Nuestros archivos JS: uno por plugin -->
+  <script src="js/slider.js"></script>
+  <script src="js/alertas.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+
+</html>
