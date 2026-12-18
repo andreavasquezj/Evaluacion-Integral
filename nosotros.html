@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Hace que el sitio se adapte al ancho de celulares (responsive) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros | Dreamy Delights</title>
+
+  <!-- Favicon: Logo de cupcake -->
+  <link rel="icon" href="img/magdalena.png" type="image/png">
+
+  <!-- Google Fonts: Poiret One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== ESTILOS (el orden importa: primero librerías, al final los propios) ===== -->
+  <!-- Bootstrap 5.3: cuadrícula, componentes y utilities -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilos del plugin bxSlider -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css" rel="stylesheet">
+  <!-- Nuestros estilos (van al final para poder sobrescribir a los anteriores) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==================== SECCIÓN: NAVBAR (igual en las 4 páginas) ==================== -->
+  <!-- navbar-expand-lg: menú completo en pantallas grandes, hamburguesa en pequeñas -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <!-- Logo y nombre de la tienda -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="img/magdalena.png" alt="Logo Dreamy Delights" width="36" height="36" class="me-2 rounded-circle">Dreamy Delights
+      </a>
+      <!-- Botón hamburguesa: abre/cierra el menú (#menu) en celulares -->
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Enlaces de las 4 páginas; ms-auto los alinea a la derecha -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== CONTENIDO PRINCIPAL (cambia en cada página) ==================== -->
+  <main class="container py-4">
+    <!-- ===== SECCIÓN 1: HISTORIA (2 columnas: texto + imagen; se apilan en celular) ===== -->
+    <section class="row align-items-center g-4 mb-5">
+      <div class="col-md-6">
+        <h1>Nuestra historia</h1>
+        <p>Dreamy Delights nació en 2020 en una cocina familiar de Miraflores. Hoy horneamos a diario con ingredientes frescos y recetas hechas con cariño.</p>
+      </div>
+      <div class="col-md-6"><img src="img/historia.jpg" class="img-fluid rounded shadow-sm" alt="Nuestra cocina"></div>
+    </section>
+
+    <!-- ===== SECCIÓN 2: PREGUNTAS FRECUENTES (componente: acordeón) ===== -->
+    <section>
+      <h2 class="mb-3">Preguntas frecuentes</h2>
+      <div class="accordion" id="faq">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a1">¿Hacen pedidos por encargo?</button></h2>
+          <div id="a1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sí, con 48 horas de anticipación.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">¿Tienen delivery?</button></h2>
+          <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Entregamos en Lima Metropolitana.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">¿Aceptan pagos con tarjeta?</button></h2>
+          <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Aceptamos tarjetas, Yape y Plin.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== SECCIÓN: PIE DE PÁGINA (igual en las 4 páginas) ==================== -->
+  <footer class="text-center text-white py-4 mt-5">
+    <div class="container">
+      <p class="mb-1">Dreamy Delights · Av. Larco 123, Miraflores, Lima</p>
+      <p class="mb-0 small">© 2026 Dreamy Delights. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS (el orden es obligatorio) ==================== -->
+  <!-- 1. jQuery: SIEMPRE primero, los plugins dependen de él -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- 2. Bootstrap JS: hace funcionar menú, modal, tabs, acordeón y carousel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <!-- 3. Plugins de jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.5/sweetalert2.all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <!-- 4. Nuestros archivos JS: uno por plugin -->
+  <script src="js/slider.js"></script>
+  <script src="js/alertas.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>
