@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Hace que el sitio se adapte al ancho de celulares (responsive) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Dreamy Delights</title>
+
+   <!-- Favicon: Logo de cupcake -->
+  <link rel="icon" href="img/magdalena.png" type="image/png">
+
+  <!-- Google Fonts: Poiret One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== ESTILOS (el orden importa: primero librerías, al final los propios) ===== -->
+  <!-- Bootstrap 5.3: cuadrícula, componentes y utilities -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilos del plugin bxSlider -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css" rel="stylesheet">
+  <!-- Nuestros estilos (van al final para poder sobrescribir a los anteriores) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==================== SECCIÓN: NAVBAR (igual en las 4 páginas) ==================== -->
+  <!-- navbar-expand-lg: menú completo en pantallas grandes, hamburguesa en pequeñas -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <!-- Logo y nombre de la tienda -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="img/magdalena.png" alt="Logo Dreamy Delights" width="36" height="36" class="me-2 rounded-circle">Dreamy Delights
+      </a>
+      <!-- Botón hamburguesa: abre/cierra el menú (#menu) en celulares -->
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Enlaces de las 4 páginas; ms-auto los alinea a la derecha -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== CONTENIDO PRINCIPAL (cambia en cada página) ==================== -->
+  <main class="container py-4">
+    <!-- ===== SECCIÓN ÚNICA: FORMULARIO (componente: form; validado por js/validacion.js) ===== -->
+    <section class="row justify-content-center">
+      <div class="col-md-7">
+        <h1 class="mb-3">Contacto</h1>
+        <!-- novalidate: desactiva la validación del navegador; la hace jQuery Validation -->
+        <form id="formContacto" novalidate>
+          <div class="mb-3"><label class="form-label" for="nombre">Nombre</label><input class="form-control" id="nombre" name="nombre"></div>
+          <div class="mb-3"><label class="form-label" for="email">Correo</label><input class="form-control" id="email" name="email" type="email"></div>
+          <div class="mb-3"><label class="form-label" for="mensaje">Mensaje</label><textarea class="form-control" id="mensaje" name="mensaje" rows="4"></textarea></div>
+          <button class="btn btn-rosa w-100" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== SECCIÓN: PIE DE PÁGINA (igual en las 4 páginas) ==================== -->
+  <footer class="text-center text-white py-4 mt-5">
+    <div class="container">
+      <p class="mb-1">Dreamy Delights · Av. Larco 123, Miraflores, Lima</p>
+      <p class="mb-0 small">© 2026 Dreamy Delights. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS (el orden es obligatorio) ==================== -->
+  <!-- 1. jQuery: SIEMPRE primero, los plugins dependen de él -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- 2. Bootstrap JS: hace funcionar menú, modal, tabs, acordeón y carousel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <!-- 3. Plugins de jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.5/sweetalert2.all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <!-- 4. Nuestros archivos JS: uno por plugin -->
+  <script src="js/slider.js"></script>
+  <script src="js/alertas.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>
